@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hesperel Kenosis Diamond Grid Mark">
+  <title>Hesperel — Kenosis Diamond-Grid Starburst Mark</title>
+  <!-- ±45° Diamond Lattice Ray Cross (from center star to 4 outer nodes) -->
+  <g stroke="#5fd6e6" stroke-linecap="round">
+    <line x1="18" y1="18" x2="46" y2="46" stroke-width="2.6" opacity="0.18"/>
+    <line x1="46" y1="18" x2="18" y2="46" stroke-width="2.6" opacity="0.18"/>
+    <line x1="18" y1="18" x2="46" y2="46" stroke-width="1.0" opacity="0.72"/>
+    <line x1="46" y1="18" x2="18" y2="46" stroke-width="1.0" opacity="0.72"/>
+  </g>
+  <g fill="#5fd6e6" opacity="0.9">
+    <circle cx="18" cy="18" r="1.35"/>
+    <circle cx="46" cy="18" r="1.35"/>
+    <circle cx="18" cy="46" r="1.35"/>
+    <circle cx="46" cy="46" r="1.35"/>
+  </g>
+  <!-- 5-Row Isometric Diamond Pillars (Amethyst / Cyan / Starlight) -->
+  <polygon points="13.00,5.10 17.90,10.00 13.00,14.90 8.10,10.00" fill="#ededed"/>
+  <polygon points="51.00,5.10 55.90,10.00 51.00,14.90 46.10,10.00" fill="#ededed"/>
+  <polygon points="13.00,16.10 17.90,21.00 13.00,25.90 8.10,21.00" fill="#5fd6e6"/>
+  <polygon points="51.00,16.10 55.90,21.00 51.00,25.90 46.10,21.00" fill="#5fd6e6"/>
+  <polygon points="13.00,27.10 17.90,32.00 13.00,36.90 8.10,32.00" fill="#a78bfa"/>
+  <polygon points="51.00,27.10 55.90,32.00 51.00,36.90 46.10,32.00" fill="#a78bfa"/>
+  <polygon points="13.00,38.10 17.90,43.00 13.00,47.90 8.10,43.00" fill="#8b5cf6"/>
+  <polygon points="51.00,38.10 55.90,43.00 51.00,47.90 46.10,43.00" fill="#8b5cf6"/>
+  <polygon points="13.00,49.10 17.90,54.00 13.00,58.90 8.10,54.00" fill="#5fd6e6"/>
+  <polygon points="51.00,49.10 55.90,54.00 51.00,58.90 46.10,54.00" fill="#5fd6e6"/>
+  <!-- Radiant Central Hesperos Starburst -->
+  <path d="M 32.00 19.20 L 35.00 29.00 L 44.80 32.00 L 35.00 35.00 L 32.00 44.80 L 29.00 35.00 L 19.20 32.00 L 29.00 29.00 Z" fill="#ededed"/>
+</svg>

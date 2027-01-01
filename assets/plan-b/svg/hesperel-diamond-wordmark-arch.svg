@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 64" fill="currentColor" role="img" aria-label="HESPEREL">
+  <title>HESPEREL — 45° Diamond-Lattice Architectural Wordmark</title>
+  <!-- H (Diamond-Faceted Pillars + Faceted Hesperos Star) -->
+  <g id="glyph-H" transform="translate(12,0)">
+    <polygon points="4,8 8,12 8,25 4,29 0,25 0,12"/>
+    <polygon points="4,35 8,39 8,52 4,56 0,52 0,39"/>
+    <polygon points="36,8 40,12 40,25 36,29 32,25 32,12"/>
+    <polygon points="36,35 40,39 40,52 36,56 32,52 32,39"/>
+    <path d="M 20.00 21.40 L 22.60 29.40 L 30.60 32.00 L 22.60 34.60 L 20.00 42.60 L 17.40 34.60 L 9.40 32.00 L 17.40 29.40 Z"/>
+  </g>
+  <!-- E (45° chamfered outer corners) -->
+  <g id="glyph-E1" transform="translate(66,0)">
+    <path d="M 4 8 H 34 V 16 H 8 V 28 H 28 V 36 H 8 V 48 H 34 V 56 H 4 L 0 52 V 12 Z"/>
+  </g>
+  <!-- S (45° diamond-cut outer corners) -->
+  <g id="glyph-S" transform="translate(114,0)">
+    <path d="M 4 8 H 34 V 16 H 8 V 28 H 30 L 34 32 V 52 L 30 56 H 0 V 48 H 26 V 36 H 4 L 0 32 V 12 Z"/>
+  </g>
+  <!-- P (45° beveled shoulder) -->
+  <g id="glyph-P" transform="translate(162,0)">
+    <path d="M 0 8 H 30 L 34 12 V 32 L 30 36 H 8 V 56 H 0 Z M 8 16 V 28 H 26 V 16 Z" fill-rule="evenodd"/>
+  </g>
+  <!-- E -->
+  <g id="glyph-E2" transform="translate(210,0)">
+    <path d="M 4 8 H 34 V 16 H 8 V 28 H 28 V 36 H 8 V 48 H 34 V 56 H 4 L 0 52 V 12 Z"/>
+  </g>
+  <!-- R (45° beveled shoulder + exact 45°-echoed diagonal leg) -->
+  <g id="glyph-R" transform="translate(258,0)">
+    <path d="M 0 8 H 30 L 34 12 V 32 L 30 36 H 25.5 L 34.5 56 H 25.5 L 17.5 36 H 8 V 56 H 0 Z M 8 16 V 28 H 26 V 16 Z" fill-rule="evenodd"/>
+  </g>
+  <!-- E -->
+  <g id="glyph-E3" transform="translate(306,0)">
+    <path d="M 4 8 H 34 V 16 H 8 V 28 H 28 V 36 H 8 V 48 H 34 V 56 H 4 L 0 52 V 12 Z"/>
+  </g>
+  <!-- L (45° base bevel) -->
+  <g id="glyph-L" transform="translate(354,0)">
+    <path d="M 0 8 H 8 V 48 H 30 V 56 H 4 L 0 52 Z"/>
+  </g>
+</svg>

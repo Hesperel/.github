@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hesperel Multi-Silicon Mark">
+  <title>Hesperel — 5-Silicon Twilight Mark</title>
+  <g id="silicon-mlx" fill="#f3fee7"><rect x="7" y="7" width="11" height="10"/><rect x="46" y="7" width="11" height="10"/></g>
+  <g id="silicon-tpu" fill="#e8be78"><rect x="7" y="17" width="11" height="10"/><rect x="46" y="17" width="11" height="10"/></g>
+  <g id="silicon-cuda" fill="#ce6300"><rect x="7" y="27" width="11" height="10"/><rect x="46" y="27" width="11" height="10"/></g>
+  <g id="silicon-rocm" fill="#9470ff"><rect x="7" y="37" width="11" height="10"/><rect x="46" y="37" width="11" height="10"/></g>
+  <g id="silicon-xpu" fill="#5fd6e6"><rect x="7" y="47" width="11" height="10"/><rect x="46" y="47" width="11" height="10"/></g>
+  <path id="hesperos-star" fill="#f3fee7" d="M 32 19.5 C 32 27.4 36.6 32 44.5 32 C 36.6 32 32 36.6 32 44.5 C 32 36.6 27.4 32 19.5 32 C 27.4 32 32 27.4 32 19.5 Z"/>
+</svg>

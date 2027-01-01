@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor" role="img" aria-label="Hesperel">
+  <title>Hesperel</title>
+  <rect x="7" y="7" width="11" height="22"/>
+  <rect x="7" y="35" width="11" height="22"/>
+  <rect x="46" y="7" width="11" height="22"/>
+  <rect x="46" y="35" width="11" height="22"/>
+  <path d="M 32 18.5 C 32 27.0 37.0 32 45.5 32 C 37.0 32 32 37.0 32 45.5 C 32 37.0 27.0 32 18.5 32 C 27.0 32 32 27.0 32 18.5 Z"/>
+</svg>
