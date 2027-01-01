@@ -1,11 +1,10 @@
-# Hesperel Web Specifications (`hesperel.org` & `hesperel.com`, `v1b`)
+# Hesperel Web Specifications (`hesperel.com`, `v1b`)
 
-## 1. Domain Split
+## 1. Web Presence
 
-| Domain | Audience & Purpose | Recommended Visual Plan |
+| Domain | Audience & Purpose | Visual Themes |
 | :--- | :--- | :--- |
-| **`hesperel.org`** | Open research portal, papers, formal proofs, benchmarks, and public-good artifacts | Plan A (*Hesperel Dusk*) editorial light/dark toggle (`Live Ink` / `Nectar` / `Delight Washi` / `Kenosis Abyss`) |
-| **`hesperel.com`** | Engineering lab, production toolchains, cloud templates, and silicon partner pages | Plan B (*Diamond Grid × Kenosis*) high-contrast dark canvas |
+| **`hesperel.com`** | Unified home for open research, papers, formal verification standards, engineering lab, toolchains, and silicon partner pages | Plan A (*Hesperel Dusk*) editorial light/dark toggle (`Live Ink` / `Nectar` / `Delight Washi` / `Kenosis Abyss`) and Plan B (*Diamond Grid × Kenosis*) high-contrast dark canvas |
 
 ## 2. Plan A Tokens (`style-paper-shaders-warp` + `style-baseten-labs`)
 
@@ -48,8 +47,8 @@
 | Browser Favicon | `assets/plan-b/svg/hesperel-diamond-mark-faceted.svg` (`B1`) | `16px` / `32px` SVG |
 | GitHub Org Avatar (Primary) | `assets/plan-a/png/hesperel-avatar-horizon-washi-light-1024.png` (Washi Light `#f6f1ea` + `#151310`) | `1024×1024` PNG |
 | GitHub Org Avatar (Dark / Alt) | `assets/plan-b/png/hesperel-avatar-kenosis-1024.png` (and `-512.png`), plus `assets/plan-a/png/hesperel-avatar-{5silicon,horizon-dark,washi-light}-1024.png` | `1024×1024` / `512×512` PNG |
-| Social / OpenGraph (Dark) | `assets/plan-b/png/hesperel-social-og-diamond-1280x640.png` | `1280×640` PNG |
-| Social / OpenGraph (Warp) | `assets/plan-a/png/hesperel-social-og-warp-1280x640.png` | `1280×640` PNG |
+| Social / OpenGraph (Primary — Plan A Warp) | `assets/plan-a/png/hesperel-social-og-warp-1280x640.png` | `1280×640` PNG |
+| Social / OpenGraph (Alt — Plan B Diamond) | `assets/plan-b/png/hesperel-social-og-diamond-1280x640.png` | `1280×640` PNG |
 | README Wordmark | `assets/plan-b/svg/hesperel-diamond-wordmark-tiles-kenosis.svg` | `420–520px` width |
 | README Mono / Print | `assets/plan-a/svg/hesperel-wordmark-modular-mono.svg` or `assets/plan-b/svg/hesperel-diamond-wordmark-tiles-mono.svg` | Scalable SVG |
 | Five-Silicon Band Mark | `assets/plan-a/svg/hesperel-mark-5silicon.svg` | Scalable SVG |

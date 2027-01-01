@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Hesperel" src="../assets/plan-b/png/hesperel-social-og-diamond-1280x640.png" width="760" />
+  <img alt="Hesperel" src="../assets/plan-a/png/hesperel-social-og-warp-1280x640.png" width="760" />
 </p>
 
 <p align="center">
@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://hesperel.org">hesperel.org</a> ·
   <a href="https://hesperel.com">hesperel.com</a> ·
   <a href="https://github.com/ZipSR">github.com/ZipSR</a>
 </p>
@@ -25,15 +24,6 @@
 3. **Edge & Open-Source First** — Prioritizing consumer GPUs, unified memory laptops, open weights, and permissive licenses so independent labs can reproduce every result.
 4. **Bit-Level Verifiable Rigor** — Pairing real-silicon measurements with formal proofs, deterministic replay, and honest disclosure of negative and mixed results.
 5. **Boundless Goodwill & Scientific AI** — Building durable open infrastructure to accelerate mathematics, physics, biology, and computer science for the common good.
-
----
-
-## Two Domains
-
-| Domain | Role |
-| :--- | :--- |
-| **`hesperel.org`** | Open research, papers, formal verification standards, and public-good datasets & artifacts. |
-| **`hesperel.com`** | Engineering lab, production toolchains, cloud templates, and silicon ecosystem partnerships. |
 
 ---
 

@@ -20,7 +20,7 @@ Hesperel maintains two complementary, orthogonally composable visual systems sto
 - **Raster Exports (`assets/plan-a/png/`):**
   - `hesperel-avatar-horizon-washi-light-1024.png` *(Primary GitHub Org Avatar — Washi Light, `#f6f1ea` + `#151310`)*
   - `hesperel-avatar-5silicon-1024.png` · `hesperel-avatar-horizon-dark-1024.png` · `hesperel-avatar-washi-light-1024.png`
-  - `hesperel-social-og-warp-1280x640.png`
+  - `hesperel-social-og-warp-1280x640.png` *(Primary Social / OpenGraph & Profile Hero Banner)*
 
 ### Plan B — *Diamond Grid × Kenosis* (Dark Digital / Favicon System)
 - **Canvas background (`style-aicanvas-pointer-fields` `02 Diamond Grid`):** Isometric `45°` lattice, zero-WebGL 60fps 2D Canvas, `2.5s` idle Lissajous ghost cursor.
@@ -39,5 +39,5 @@ Hesperel maintains two complementary, orthogonally composable visual systems sto
 
 - Keep clear space equal to at least one diamond facet / mark stroke width around all emblems.
 - Do not distort aspect ratios, add drop shadows, or recolor the five-silicon spectrum outside approved presets.
-- Pair **`hesperel.org`** with academic/research communications and **`hesperel.com`** with engineering/ecosystem materials.
+- Use **`hesperel.com`** for official research, engineering, and ecosystem communications.
 - **`ZipSR`** (`github.com/ZipSR`) maintains its own dedicated sub-brand assets (`7` SVG + `7` PNG) as an open-source technical maintenance organization under the Hesperel umbrella.
