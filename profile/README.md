@@ -37,20 +37,12 @@
 
 ---
 
-## Flagship Ecosystem & Repositories
+## Open-Source Projects
 
 | Repository | Scope | Reference / Notes |
 | :--- | :--- | :--- |
-| **[`github.com/ZipSR`](https://github.com/ZipSR)** *(Flagship)* | Masterless low-bit training ecosystem across CUDA, ROCm, Intel XPU, Apple Metal, and RTL | `zipsr-adamw` · `zipsr-mlx` · `zipsr-silicon` |
-| **`numdiff-kit`** | Cross-precision numerical difference and error-budget auditing toolkit | `arXiv:2610.40485` |
-| **`formal-gpu-donate`** | Formal GPU verification harnesses and open donation tooling | Public verification infrastructure |
-| **`rtl-0dsp-synth-env`** | Zero-DSP RTL synthesis and near-SRAM hardware-IP verification environment | `arXiv:2611.10730` |
-| **`tla-protocol-env`** | Reproducible TLA+ protocol checking environment for distributed training | Formal specifications |
-| **`tla-trace-cpp`** | C++ trace refinement and verification utilities for TLA+ models | Trace auditing |
-| **`determinism-ledger`** | Cross-run determinism accounting and reproducibility records | Verification ledger |
-| **`rl-verifier-throughput`** | High-throughput verification benchmarks for RL post-training pipelines | Systems benchmarking |
-| **`MoEIR`** | Intermediate representation and tooling for sparse Mixture-of-Experts kernels | Compiler / kernel IR |
-| **`art-design`** | Open brand assets, typography notes, and visual design specifications | Plans A & B (`12` SVG + `8` PNG) |
+| **[`github.com/ZipSR`](https://github.com/ZipSR)** *(Flagship)* | Masterless low-bit training ecosystem across CUDA, ROCm, Intel XPU, Apple Metal, and RTL | `zipsr-adamw` · `zipsr-mlx` · `zipsr-silicon` (`Apache-2.0` · [`arXiv:2612.32866`](https://arxiv.org/abs/2612.32866)) |
+| **`numdiff-kit`** | Layer-by-layer cross-precision numerical difference and error-budget auditing toolkit | `Apache-2.0` · [`arXiv:2610.40485`](https://arxiv.org/abs/2610.40485) |
 
 ---
 
