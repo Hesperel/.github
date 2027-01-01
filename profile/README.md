@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img alt="Hesperel Wordmark" src="../assets/plan-a/svg/hesperel-wordmark-modular-5silicon.svg" width="420" />
+</p>
+
+<p align="center">
   <strong>Open, edge, and multi-silicon AI research—built with boundless goodwill to keep intelligence plural, sovereign, and scientifically unstoppable.</strong>
 </p>
 
