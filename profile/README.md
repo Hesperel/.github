@@ -12,7 +12,8 @@
 
 <p align="center">
   <a href="https://hesperel.com">hesperel.com</a> ·
-  <a href="https://github.com/ZipSR">github.com/ZipSR</a>
+  <a href="https://github.com/ZipSR">github.com/ZipSR</a> ·
+  <a href="mailto:contact@hesperel.com">contact@hesperel.com</a>
 </p>
 
 ---

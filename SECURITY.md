@@ -10,6 +10,8 @@ Instead, report vulnerabilities confidentially through **GitHub Private Vulnerab
 2. Navigate to **Security → Advisories → Report a vulnerability**.
 3. Provide a clear description, affected version/commit, and minimal reproduction steps.
 
+If GitHub Private Vulnerability Reporting is unavailable or you need to reach maintainers directly regarding a security issue, email [security@hesperel.com](mailto:security@hesperel.com) (plain text preferred; do not include sensitive credentials or private data).
+
 Maintainers will acknowledge receipt promptly and coordinate disclosure and fixes privately before any public advisory is published.
 
 ## Supported Scope
