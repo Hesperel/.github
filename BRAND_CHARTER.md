@@ -2,8 +2,6 @@
 
 **Canonical One-Liner (EN):** *Open, edge, and multi-silicon AI research—built with boundless goodwill to keep intelligence plural, sovereign, and scientifically unstoppable.*
 
-**中文核心价值观：** *开源、端侧与多硅优先的去中心 AI 研究——以无穷善意与硬核工程，加速科学进步，守护多元与自主的智能主权。*
-
 ---
 
 ## 1. Visual Identity Architecture (Plans A & B — `12` SVG + `8` PNG)
